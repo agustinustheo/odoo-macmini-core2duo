@@ -24,7 +24,8 @@ process, and is already configured for the user's Odoo.
    has the most timesheets; ask the user if unsure).
 4. Use `--dry-run` before writes, and confirm with the user before posting
    messages to followers, posting or resetting invoices, deleting, or changing
-   users.
+   users. For a message, only "send it" or similar is a go-ahead, not "that
+   chat is good".
 5. To see an image someone sent: `odoo-cli chatter read MODEL ID --download images`
    (or `chat read CHANNEL --download images`), then open each `path` from the
    output with the Read tool.
